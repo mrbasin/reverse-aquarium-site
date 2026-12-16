@@ -1,0 +1,282 @@
+{
+  "sceneUrl": "/aquarium/scene.glb",
+  "fish": [
+    {
+      "id": "ACHILLES_TANG",
+      "name": "Achilles Tang",
+      "url": "/aquarium/fish/ACHILLES_TANG.glb"
+    },
+    {
+      "id": "ADDIS_BUTTERFLYFISH",
+      "name": "Addis Butterflyfish",
+      "url": "/aquarium/fish/ADDIS_BUTTERFLYFISH.glb"
+    },
+    {
+      "id": "BLUE_DAMSELFISH",
+      "name": "Blue Damselfish",
+      "url": "/aquarium/fish/BLUE_DAMSELFISH.glb"
+    },
+    {
+      "id": "BLUE_RING_ANGELFISH",
+      "name": "Blue Ring Angelfish",
+      "url": "/aquarium/fish/BLUE_RING_ANGELFISH.glb"
+    },
+    {
+      "id": "CLEARFIN_LIONFISH",
+      "name": "Clearfin Lionfish",
+      "url": "/aquarium/fish/CLEARFIN_LIONFISH.glb"
+    },
+    {
+      "id": "CLOWN_TRIGGERFISH",
+      "name": "Clown Triggerfish",
+      "url": "/aquarium/fish/CLOWN_TRIGGERFISH.glb"
+    },
+    {
+      "id": "COPPERBAND_BUTTERFLYFISH",
+      "name": "Copperband Butterflyfish",
+      "url": "/aquarium/fish/COPPERBAND_BUTTERFLYFISH.glb"
+    },
+    {
+      "id": "EMPEROR_ANGELFISH",
+      "name": "Emperor Angelfish",
+      "url": "/aquarium/fish/EMPEROR_ANGELFISH.glb"
+    },
+    {
+      "id": "FLAME_ANGELFISH",
+      "name": "Flame Angelfish",
+      "url": "/aquarium/fish/FLAME_ANGELFISH.glb"
+    },
+    {
+      "id": "FORCEPS_FISH",
+      "name": "Forceps Fish",
+      "url": "/aquarium/fish/FORCEPS_FISH.glb"
+    },
+    {
+      "id": "FRENCH_ANGELFISH",
+      "name": "French Angelfish",
+      "url": "/aquarium/fish/FRENCH_ANGELFISH.glb"
+    },
+    {
+      "id": "KORAN_ANGELFISH",
+      "name": "Koran Angelfish",
+      "url": "/aquarium/fish/KORAN_ANGELFISH.glb"
+    },
+    {
+      "id": "LONGFIN_BANNERFISH",
+      "name": "Longfin Bannerfish",
+      "url": "/aquarium/fish/LONGFIN_BANNERFISH.glb"
+    },
+    {
+      "id": "PERCULA_CLOWNFISH",
+      "name": "Percula Clownfish",
+      "url": "/aquarium/fish/PERCULA_CLOWNFISH.glb"
+    },
+    {
+      "id": "PICASSO_TRIGGERFISH",
+      "name": "Picasso Triggerfish",
+      "url": "/aquarium/fish/PICASSO_TRIGGERFISH.glb"
+    },
+    {
+      "id": "POWDER_BLUE_TANG",
+      "name": "Powder Blue Tang",
+      "url": "/aquarium/fish/POWDER_BLUE_TANG.glb"
+    },
+    {
+      "id": "PURPLE_TANG",
+      "name": "Purple Tang",
+      "url": "/aquarium/fish/PURPLE_TANG.glb"
+    },
+    {
+      "id": "QUEEN_ANGELFISH",
+      "name": "Queen Angelfish",
+      "url": "/aquarium/fish/QUEEN_ANGELFISH.glb"
+    },
+    {
+      "id": "REDFIN_BUTTERFLYFISH",
+      "name": "Redfin Butterflyfish",
+      "url": "/aquarium/fish/REDFIN_BUTTERFLYFISH.glb"
+    },
+    {
+      "id": "REGAL_ANGELFISH",
+      "name": "Regal Angelfish",
+      "url": "/aquarium/fish/REGAL_ANGELFISH.glb"
+    },
+    {
+      "id": "REGAL_TANG",
+      "name": "Regal Tang",
+      "url": "/aquarium/fish/REGAL_TANG.glb"
+    },
+    {
+      "id": "ROCK_BEAUTY_ANGELFISH",
+      "name": "Rock Beauty Angelfish",
+      "url": "/aquarium/fish/ROCK_BEAUTY_ANGELFISH.glb"
+    },
+    {
+      "id": "ROYAL_GRAMMA",
+      "name": "Royal Gramma",
+      "url": "/aquarium/fish/ROYAL_GRAMMA.glb"
+    },
+    {
+      "id": "SQUARESPOT_ANTHIAS",
+      "name": "Squarespot Anthias",
+      "url": "/aquarium/fish/SQUARESPOT_ANTHIAS.glb"
+    },
+    {
+      "id": "THREADFIN_BUTTERFLYFISH",
+      "name": "Threadfin Butterflyfish",
+      "url": "/aquarium/fish/THREADFIN_BUTTERFLYFISH.glb"
+    },
+    {
+      "id": "THREE-STRIPE_DAMSELFISH",
+      "name": "Three-Stripe Damselfish",
+      "url": "/aquarium/fish/THREE-STRIPE_DAMSELFISH.glb"
+    },
+    {
+      "id": "VOLITANS_LIONFISH",
+      "name": "Volitans Lionfish",
+      "url": "/aquarium/fish/VOLITANS_LIONFISH.glb"
+    },
+    {
+      "id": "YELLOW_TANG",
+      "name": "Yellow Tang",
+      "url": "/aquarium/fish/YELLOW_TANG.glb"
+    }
+  ],
+  "scenery": [
+    {
+      "id": "ANEMONE"
+    },
+    {
+      "id": "BARNACLES"
+    },
+    {
+      "id": "CALENDAR"
+    },
+    {
+      "id": "CAVE"
+    },
+    {
+      "id": "CAVEBACK"
+    },
+    {
+      "id": "CAVEFLOOR"
+    },
+    {
+      "id": "CIRCLE"
+    },
+    {
+      "id": "CLAM1"
+    },
+    {
+      "id": "CLAM2"
+    },
+    {
+      "id": "CLAM3"
+    },
+    {
+      "id": "CLOCK"
+    },
+    {
+      "id": "CLOCKETCHED"
+    },
+    {
+      "id": "CRYSTAL"
+    },
+    {
+      "id": "DIGICLOCK"
+    },
+    {
+      "id": "DISTANCE"
+    },
+    {
+      "id": "ELEPHANTEAR6"
+    },
+    {
+      "id": "ELKHORN"
+    },
+    {
+      "id": "ELKROCK"
+    },
+    {
+      "id": "FEATHERDUSTER"
+    },
+    {
+      "id": "FEATHERDUSTER2"
+    },
+    {
+      "id": "FEATHERDUSTER3"
+    },
+    {
+      "id": "FINGERCORAL"
+    },
+    {
+      "id": "FINGERCORALSURROUND"
+    },
+    {
+      "id": "FLOOR15TOP"
+    },
+    {
+      "id": "FLOORFRONT"
+    },
+    {
+      "id": "GORGONIA"
+    },
+    {
+      "id": "GREENCARPET3"
+    },
+    {
+      "id": "GREENCARPETROCKT"
+    },
+    {
+      "id": "GREENLEATHER"
+    },
+    {
+      "id": "JELLYBLOB"
+    },
+    {
+      "id": "LOGO"
+    },
+    {
+      "id": "MIDMUSHROOMSFRONT"
+    },
+    {
+      "id": "MIDMUSHROOMSREAR"
+    },
+    {
+      "id": "MORAYEEL"
+    },
+    {
+      "id": "ROCKRIGHT"
+    },
+    {
+      "id": "ROCKRIGHTCAP"
+    },
+    {
+      "id": "SEAFAN2"
+    },
+    {
+      "id": "SECONDHAND"
+    },
+    {
+      "id": "SHADOWS"
+    },
+    {
+      "id": "SHADOWS2"
+    },
+    {
+      "id": "STARFISH"
+    },
+    {
+      "id": "STARSHAD"
+    },
+    {
+      "id": "TOUCHMENOT"
+    },
+    {
+      "id": "TRANSLUCCORAL"
+    },
+    {
+      "id": "WHITECORAL"
+    }
+  ]
+}

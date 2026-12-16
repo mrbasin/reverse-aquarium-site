@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#061a24">
+    <meta name="description" content="A panoramic, interactive Marine Aquarium, with the original reef, tropical fish, and underwater sound.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230c2936'/%3E%3Cpath d='M5 24q12-18 28-3l9-7v20l-9-7Q17 41 5 24Z' fill='%23b4ece6'/%3E%3Ccircle cx='14' cy='23' r='1.6' fill='%230c2936'/%3E%3C/svg%3E">
+    <title>Marine Aquarium 3</title>
+    <script type="module" crossorigin src="./assets/index-Cxu00Ie4.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DCmhRw2S.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Dz4bxI28.css">
+  </head>
+  <body>
+    <main id="aquarium" aria-label="Marine Aquarium">
+      <canvas id="tank" aria-label="Animated saltwater aquarium. Use the left and right arrow keys to pan." tabindex="0"></canvas>
+      <div class="chrome top-chrome">
+        <h1>Marine <em>Aquarium</em></h1>
+      </div>
+      <div id="loading" role="status">
+        <div class="loading-inner">
+          <p id="load-label">Opening aquarium</p>
+          <progress id="load-progress" max="1" value="0.02"></progress>
+          <button id="retry" type="button" hidden>Try again</button>
+        </div>
+      </div>
+      <div id="controls" class="chrome" hidden>
+        <nav class="dock" aria-label="Aquarium controls">
+          <button type="button" id="fish-button" class="dock-button" aria-haspopup="dialog" aria-controls="fish-panel" aria-expanded="false">
+            <span data-icon="fish"></span><span id="fish-count">16 fish</span>
+          </button>
+          <span class="rule"></span>
+          <div class="pan-controls">
+            <button type="button" id="left" class="icon-button" title="Pan left (←)" aria-label="Pan left"><span data-icon="left"></span></button>
+            <button type="button" id="auto" class="dock-button" aria-label="Auto pan" aria-pressed="true" title="Toggle auto pan (P)">
+              <span id="pan-icon" data-icon="pause"></span><span>Auto pan</span>
+            </button>
+            <button type="button" id="right" class="icon-button" title="Pan right (→)" aria-label="Pan right"><span data-icon="right"></span></button>
+          </div>
+          <span class="rule"></span>
+          <button type="button" id="audio-button" class="icon-button" aria-label="Sound settings" title="Sound settings" aria-haspopup="dialog" aria-controls="audio-panel" aria-expanded="false"><span id="audio-icon" data-icon="mute"></span></button>
+          <button type="button" id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen (F)"><span id="full-icon" data-icon="maximize"></span></button>
+        </nav>
+      </div>
+      <section id="fish-panel" class="panel fish-panel" role="dialog" aria-labelledby="fish-heading" hidden>
+        <div class="panel-head">
+          <h2 id="fish-heading">Tank population</h2>
+          <button type="button" class="icon-button dismiss" aria-label="Close fish settings"><span data-icon="close"></span></button>
+        </div>
+        <div class="collection-summary"><span id="population-summary">16 of 30 fish</span><button type="button" id="shuffle"><span data-icon="shuffle"></span>Shuffle</button></div>
+        <label class="search-box"><span data-icon="search"></span><input type="search" id="species-filter" aria-label="Search fish" placeholder="Search fish" autocomplete="off"></label>
+        <ul id="species-list" aria-label="Fish species"></ul>
+        <p id="empty-search" hidden>No matching fish.</p>
+      </section>
+      <section id="audio-panel" class="panel audio-panel" role="dialog" aria-labelledby="audio-heading" hidden>
+        <div class="panel-head">
+          <h2 id="audio-heading">Sound</h2>
+          <button type="button" class="icon-button dismiss" aria-label="Close sound settings"><span data-icon="close"></span></button>
+        </div>
+        <button type="button" class="sound-row" id="bubbles" role="switch" aria-checked="false"><span data-icon="bubbles"></span><span>Bubble ambience</span><span class="switch-track"></span></button>
+        <button type="button" class="sound-row" id="music" role="switch" aria-checked="false"><span data-icon="music"></span><span>Guitar music</span><span class="switch-track"></span></button>
+      </section>
+      <div id="notice" role="status" hidden></div>
+    </main>
+  </body>
+</html>
