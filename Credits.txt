@@ -1,4 +1,6 @@
-Marine Aquarium 3.3 artwork, models and audio are from the supplied SereneScreen Marine Aquarium installer, Prolific Publishing, Inc.
+Reverse Aquarium
+
+Artwork, models and audio come from the original SereneScreen screensaver by Prolific Publishing, Inc.
 
 The web application also uses the following open-source components.
 
